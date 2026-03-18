@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+
+datasets/processed/data/
+datasets/backups/
+datasets/external/
+
+artifacts/logs/
+artifacts/outputs/
+artifacts/packages/
+
+vehicle-dataset-for-yolo.zip
